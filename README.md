@@ -10,3 +10,4 @@ Krav til kjøring:
 -Må kun kjøres en gang per forest
 
 Følgende kommando skal kjøres på server:
+$Script="$env:TEMP\Rotate-AzureADSSOKerberosKey.ps1"; Invoke-WebRequest "https://raw.githubusercontent.com/WaveitAS/EntraConnect_RotateSSOKerberosKey/v1.0.0/Rotate-AzureADSSOKerberosKey.ps1" -OutFile $Script; & $Script
